@@ -1,0 +1,6 @@
+# Ignore compiled C++ executable files
+# Ignore compiled C++ executables
+/exercise*
+/excersize*
+
+
